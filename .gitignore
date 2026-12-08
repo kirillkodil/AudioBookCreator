@@ -1,0 +1,22 @@
+# --- generated / downloaded: never committed ---
+# build tree and compiled engine (rebuild with tools\build_*.bat)
+build/
+bin/
+
+# converted audio, chunk parts, logs
+output/
+*.log
+*.wav
+*.mp3
+
+# Python caches
+__pycache__/
+*.pyc
+
+# bundled binary -- download instead (see README, "Optional Python extras"):
+#   winget install Gyan.FFmpeg   or   pip install imageio-ffmpeg
+tools/ffmpeg.exe
+
+# personal voice-cloning references (keep locally, don't publish)
+samples/*
+!samples/.gitkeep
