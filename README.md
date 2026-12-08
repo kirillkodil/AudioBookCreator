@@ -45,6 +45,9 @@ AudioBookCreator\
    ```bat
    python src\tts_converter.py "%USERPROFILE%\Downloads\book.txt" -o output\book.wav
    ```
+5. **Full conversion to mp3:**
+   ```bat
+   run_convert.bat "book.txt" --speed 0.8 --mp3 --chunk-size 1000    --speaker voice2.wav
 
 Full step-by-step guide (including raw `llama-tts` commands and voice
 cloning): see **docs\INSTRUCTIONS.md**.
