@@ -1,6 +1,6 @@
 # AudioBookCreator
 
-Convert text files (books, articles) to audiobook audio (WAV) using the
+Convert text files (books, articles) to audiobook audio (WAV/MP3) using the
 **VoxCPM2** text-to-speech model (openbmb/VoxCPM2) running locally through
 **llama.cpp** (`llama-tts` tool, GGUF quantization by ggml-org).
 
